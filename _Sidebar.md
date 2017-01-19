@@ -1,6 +1,6 @@
 ---
 ## sidebar
-- [doA](www.baidu.com)
+- [anim](anim)
 - doB
 - doC
   - doC1
