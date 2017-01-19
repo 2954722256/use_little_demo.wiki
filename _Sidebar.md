@@ -1,6 +1,6 @@
 ---
 ## sidebar
-- doA[www.baidu.com]
+- [doA](www.baidu.com)
 - doB
 - doC
   - doC1
