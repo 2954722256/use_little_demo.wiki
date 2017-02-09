@@ -2,6 +2,8 @@
 ## coordinator
 一些 coordinator以及对于的理解类    
 后面 再做说明
+较详细的说明，可以见 [自己简书相关文章](http://www.jianshu.com/p/e8f14a1f16a3)
+
 
 
 对应的包：
