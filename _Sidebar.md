@@ -10,6 +10,7 @@
 - [dispatchevent_about](dispatchevent_about)
 - [eventbus3test](eventbus3test)
 - [javacode](javacode)
+- [middleware](middleware)
 - [orm](orm)
 - [player](player)
 - [quickside](quickside)
